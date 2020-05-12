@@ -1,1 +1,3 @@
-This is my footer
+
+***
+Created By Jaclyn Seychell : 2020
